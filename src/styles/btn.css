@@ -1,0 +1,166 @@
+.grid {
+
+    max-width: 300px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+
+    margin: 20px auto;
+
+}
+
+.grid-sec {
+
+    grid-column: span 4;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+}
+
+/* BUTTONS */
+
+.b {
+
+    padding: 18px;
+
+    font-size: 1.3rem;
+
+    font-weight: bold;
+
+    background: #3c3f58;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+    box-shadow:
+      0 4px 10px rgba(0,0,0,0.3);
+
+}
+
+/* HOVER */
+
+.b:hover {
+
+    background: #50537a;
+
+    transform: translateY(-2px);
+}
+
+/* CLICK EFFECT */
+
+.b:active {
+
+    transform: scale(0.95);
+
+    background: #6c70a7;
+}
+
+/* DISPLAY */
+
+.display-box {
+
+    width: 100%;
+
+    min-height: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+    border-radius: 15px;
+
+    background: #f4f4f4;
+
+    border: 2px solid #ddd;
+
+    overflow-x: auto;
+
+    box-sizing: border-box;
+
+    box-shadow:
+      inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* DISPLAY TEXT */
+
+.display-box h2 {
+
+    margin: 0;
+
+    font-size: 2rem;
+
+    color: #222;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+/* SCROLLBAR */
+
+.display-box::-webkit-scrollbar {
+
+    height: 5px;
+}
+
+.display-box::-webkit-scrollbar-thumb {
+
+    background: #888;
+
+    border-radius: 10px;
+}
+
+/* REALISTIC CURSOR */
+
+.cursor {
+
+    display: inline-block;
+
+    width: 2px;
+
+    height: 32px;
+
+    background: #111;
+
+    margin: 0 2px;
+
+    vertical-align: middle;
+
+    animation: blink 1s infinite;
+}
+
+/* BLINK EFFECT */
+
+@keyframes blink {
+
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}

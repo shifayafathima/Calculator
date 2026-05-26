@@ -1,0 +1,30 @@
+.App {
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  
+
+  font-family: Poppins, sans-serif;
+}
+
+.disbtn {
+
+  width: 340px;
+
+  margin: auto;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  background: #2b2b3d;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.4),
+    inset 0 0 10px rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255,255,255,0.1);
+}
